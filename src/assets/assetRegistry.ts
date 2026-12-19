@@ -22,7 +22,9 @@ export const BRAND_IDENTITY = {
   customGlbModelUrl: undefined as string | undefined,
 };
 
-const publicAsset = (path: string): string => `${import.meta.env.BASE_URL}${path.replace(/^\\/+/, '')}`;\n\nexport const OFFICIAL_LOGO_URL = publicAsset('/assets/aistudio/Fichier_7-100_645ee1d1.jpg');
+const publicAsset = (path: string): string => `${import.meta.env.BASE_URL}${path.startsWith('/') ? path.slice(1) : path}`;
+
+export const OFFICIAL_LOGO_URL = publicAsset('/assets/aistudio/Fichier_7-100_645ee1d1.jpg');
 export const BRAND_IDENTITY_SHEET_URL = publicAsset('/assets/aistudio/Fichier_61000_3d341eba.jpg');
 export const PRODUCT_TURNAROUND_URL =
   publicAsset('/assets/aistudio/Vues_du_pot_de_miel_K_r_Lem_bce33952.png');
