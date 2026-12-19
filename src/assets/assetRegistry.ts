@@ -22,18 +22,18 @@ export const BRAND_IDENTITY = {
   customGlbModelUrl: undefined as string | undefined,
 };
 
-export const OFFICIAL_LOGO_URL = '/assets/aistudio/Fichier_7-100_645ee1d1.jpg';
-export const BRAND_IDENTITY_SHEET_URL = '/assets/aistudio/Fichier_61000_3d341eba.jpg';
+const publicAsset = (path: string): string => `${import.meta.env.BASE_URL}${path.replace(/^\\/+/, '')}`;\n\nexport const OFFICIAL_LOGO_URL = publicAsset('/assets/aistudio/Fichier_7-100_645ee1d1.jpg');
+export const BRAND_IDENTITY_SHEET_URL = publicAsset('/assets/aistudio/Fichier_61000_3d341eba.jpg');
 export const PRODUCT_TURNAROUND_URL =
-  '/assets/aistudio/Vues_du_pot_de_miel_K_r_Lem_bce33952.png';
+  publicAsset('/assets/aistudio/Vues_du_pot_de_miel_K_r_Lem_bce33952.png');
 export const STORYBOARD_REF_URL =
-  '/assets/aistudio/image.png_31e7c753_7c9f0857.jpg';
+  publicAsset('/assets/aistudio/image.png_31e7c753_7c9f0857.jpg');
 
 export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
   hero: {
-    desktop: '/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg',
-    tablet: '/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg',
-    mobile: '/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg',
+    desktop: publicAsset('/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg'),
+    tablet: publicAsset('/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg'),
+    mobile: publicAsset('/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg'),
     alt: 'Coulée dorée de miel pur Kër Lem tombant d’une cuillère en bois',
     objectPosition: {
       desktop: '50% 42%',
@@ -42,9 +42,9 @@ export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
     },
   },
   woman: {
-    desktop: '/assets/aistudio/Adapting_image_for_desktop_format_e3140d79_7c12f6b3.jpg',
-    tablet: '/assets/aistudio/Adapting_image_for_desktop_format_e3140d79_7c12f6b3.jpg',
-    mobile: '/assets/aistudio/Adapting_image_for_desktop_format_e3140d79_7c12f6b3.jpg',
+    desktop: publicAsset('/assets/aistudio/Adapting_image_for_desktop_format_e3140d79_7c12f6b3.jpg'),
+    tablet: publicAsset('/assets/aistudio/Adapting_image_for_desktop_format_e3140d79_7c12f6b3.jpg'),
+    mobile: publicAsset('/assets/aistudio/Adapting_image_for_desktop_format_e3140d79_7c12f6b3.jpg'),
     alt: 'Jeune femme versant un filet de miel pur sur une salade fraîche à table',
     objectPosition: {
       desktop: '50% 50%',
@@ -53,9 +53,9 @@ export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
     },
   },
   athlete: {
-    desktop: '/assets/aistudio/Athletic_young_man_holding_bowl_f63b289e_1c4fe6ac.jpg',
-    tablet: '/assets/aistudio/Athletic_young_man_holding_bowl_f63b289e_1c4fe6ac.jpg',
-    mobile: '/assets/aistudio/Athletic_young_man_holding_bowl_f63b289e_1c4fe6ac.jpg',
+    desktop: publicAsset('/assets/aistudio/Athletic_young_man_holding_bowl_f63b289e_1c4fe6ac.jpg'),
+    tablet: publicAsset('/assets/aistudio/Athletic_young_man_holding_bowl_f63b289e_1c4fe6ac.jpg'),
+    mobile: publicAsset('/assets/aistudio/Athletic_young_man_holding_bowl_f63b289e_1c4fe6ac.jpg'),
     alt: 'Jeune sportif africain souriant après l’entraînement devant son bol au miel Kër Lem',
     objectPosition: {
       desktop: '50% 50%',
@@ -64,9 +64,9 @@ export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
     },
   },
   family: {
-    desktop: '/assets/aistudio/Adapt_image_for_desktop_format_443778f4_6b646a6a.jpg',
-    tablet: '/assets/aistudio/Adapt_image_for_desktop_format_443778f4_6b646a6a.jpg',
-    mobile: '/assets/aistudio/Adapt_image_for_desktop_format_443778f4_6b646a6a.jpg',
+    desktop: publicAsset('/assets/aistudio/Adapt_image_for_desktop_format_443778f4_6b646a6a.jpg'),
+    tablet: publicAsset('/assets/aistudio/Adapt_image_for_desktop_format_443778f4_6b646a6a.jpg'),
+    mobile: publicAsset('/assets/aistudio/Adapt_image_for_desktop_format_443778f4_6b646a6a.jpg'),
     alt: 'Mère et fille cuisinant ensemble dans une cuisine lumineuse avec le pot Kër Lem',
     objectPosition: {
       desktop: '50% 50%',
@@ -75,9 +75,9 @@ export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
     },
   },
   explosion: {
-    desktop: '/assets/aistudio/Adapte_et_optimise_l_image_fe54ce30_9c286013.jpg',
-    tablet: '/assets/aistudio/Adapte_et_optimise_l_image_fe54ce30_9c286013.jpg',
-    mobile: '/assets/aistudio/Adapte_et_optimise_l_image_fe54ce30_9c286013.jpg',
+    desktop: publicAsset('/assets/aistudio/Adapte_et_optimise_l_image_fe54ce30_9c286013.jpg'),
+    tablet: publicAsset('/assets/aistudio/Adapte_et_optimise_l_image_fe54ce30_9c286013.jpg'),
+    mobile: publicAsset('/assets/aistudio/Adapte_et_optimise_l_image_fe54ce30_9c286013.jpg'),
     alt: 'Vague dorée de miel pur en mouvement autour du pot Kër Lem intact',
     objectPosition: {
       desktop: '50% 50%',
@@ -86,9 +86,9 @@ export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
     },
   },
   natural: {
-    desktop: '/assets/aistudio/Adapt_image_for_desktop_format_d0a2be55_daf62ceb.jpg',
-    tablet: '/assets/aistudio/Adapt_image_for_desktop_format_d0a2be55_daf62ceb.jpg',
-    mobile: '/assets/aistudio/Adapt_image_for_desktop_format_d0a2be55_daf62ceb.jpg',
+    desktop: publicAsset('/assets/aistudio/Adapt_image_for_desktop_format_d0a2be55_daf62ceb.jpg'),
+    tablet: publicAsset('/assets/aistudio/Adapt_image_for_desktop_format_d0a2be55_daf62ceb.jpg'),
+    mobile: publicAsset('/assets/aistudio/Adapt_image_for_desktop_format_d0a2be55_daf62ceb.jpg'),
     alt: 'Pot ouvert Kër Lem avec couvercle en bois et coulée de miel doré sur une cuillère',
     objectPosition: {
       desktop: '50% 50%',
@@ -97,9 +97,9 @@ export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
     },
   },
   welcome: {
-    desktop: '/assets/aistudio/Optimize_image_for_desktop_format_6ecbd21c_18c29449.jpg',
-    tablet: '/assets/aistudio/Optimize_image_for_desktop_format_6ecbd21c_18c29449.jpg',
-    mobile: '/assets/aistudio/Optimize_image_for_desktop_format_6ecbd21c_18c29449.jpg',
+    desktop: publicAsset('/assets/aistudio/Optimize_image_for_desktop_format_6ecbd21c_18c29449.jpg'),
+    tablet: publicAsset('/assets/aistudio/Optimize_image_for_desktop_format_6ecbd21c_18c29449.jpg'),
+    mobile: publicAsset('/assets/aistudio/Optimize_image_for_desktop_format_6ecbd21c_18c29449.jpg'),
     alt: 'Pot Kër Lem 500 g sur une table en bois avec yaourt au miel, pain artisanal et cuillère',
     objectPosition: {
       desktop: '50% 50%',
@@ -110,11 +110,11 @@ export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
 };
 
 export const SECONDARY_MEDIA = {
-  macroFlowing: '/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg',
-  tastingRitual: '/assets/aistudio/Honey_pot_tasting_ritual_5c7e1ee7_adc29046.jpg',
+  macroFlowing: publicAsset('/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg'),
+  tastingRitual: publicAsset('/assets/aistudio/Honey_pot_tasting_ritual_5c7e1ee7_adc29046.jpg'),
   floatingEditorial:
     '/assets/aistudio/Cr_er_photographie_publicitaire___c4dc09e5_2K_22a96a8c.jpg',
-  familyCake: '/assets/aistudio/Woman_and_children_baking_cake_f09b592b_c45e052f.jpg',
+  familyCake: publicAsset('/assets/aistudio/Woman_and_children_baking_cake_f09b592b_c45e052f.jpg'),
 };
 
 /**
