@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette officielle Kër Lem (Adobe Color) */
+  --color-olive-bronze: #6E6002;
+  --color-golden-marigold: #F5B321;
+  --color-chestnut-brown: #612F12;
+  --color-chestnut-deep: #3B1B09;
+  --color-warm-cream: #F5E5D8;
+  --color-cream-soft: #FBF3EC;
+  --color-greige: #CDC6B3;
+
+  --font-display: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --kl-olive: #6E6002;
+  --kl-marigold: #F5B321;
+  --kl-chestnut: #612F12;
+  --kl-chestnut-deep: #341707;
+  --kl-cream: #F5E5D8;
+  --kl-cream-light: #FBF3EC;
+  --kl-greige: #CDC6B3;
+  --kl-hairline: rgba(97, 47, 18, 0.16);
+  --kl-hairline-light: rgba(245, 229, 216, 0.18);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--kl-cream);
+  color: var(--kl-chestnut);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background-color: var(--kl-cream);
+  color: var(--kl-chestnut);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-accent {
+  font-family: var(--font-serif);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Tactile warm paper grain texture — pure CSS, zero external requests */
+.cream-grain {
+  background-image: radial-gradient(rgba(97, 47, 18, 0.04) 0.7px, transparent 0.7px);
+  background-size: 16px 16px;
+}
+
+/* Subtle hexagonal background hint inspired by the bee emblem */
+.hex-subtle {
+  background-image:
+    radial-gradient(circle at 12% 20%, rgba(245, 179, 33, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 86% 72%, rgba(110, 96, 2, 0.09) 0%, transparent 48%);
+}
+
+:focus-visible {
+  outline: 2px solid #F5B321;
+  outline-offset: 3px;
+}
+
+.nav-underline {
+  position: relative;
+}
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.nav-underline:hover::after,
+.nav-underline:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+.btn-kl {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-kl:active {
+  transform: scale(0.98);
+}
+
+/* Reduced motion override toggled programmatically or by OS preference */
+.reduced-motion,
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5E5D8;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(97, 47, 18, 0.32);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6E6002;
+}
