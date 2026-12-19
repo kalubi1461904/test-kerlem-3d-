@@ -115,7 +115,7 @@ export const SECONDARY_MEDIA = {
   macroFlowing: publicAsset('/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg'),
   tastingRitual: publicAsset('/assets/aistudio/Honey_pot_tasting_ritual_5c7e1ee7_adc29046.jpg'),
   floatingEditorial:
-    '/assets/aistudio/Cr_er_photographie_publicitaire___c4dc09e5_2K_22a96a8c.jpg',
+    publicAsset('/assets/aistudio/Cr_er_photographie_publicitaire___c4dc09e5_2K_22a96a8c.jpg'),
   familyCake: publicAsset('/assets/aistudio/Woman_and_children_baking_cake_f09b592b_c45e052f.jpg'),
 };
 
